@@ -18,6 +18,6 @@
     "study plan"
   ],
   "mcpServers": "./.mcp.json",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "privacyPolicyUrl": "https://linusai.app/privacy"
 }

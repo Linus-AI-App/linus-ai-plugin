@@ -30,9 +30,9 @@
       "Make me an 8-week Spanish study plan and save it to Linus",
       "Plan 3 days in Lisbon from my saved places and save it as a trip"
     ],
-    "brandColor": "#14A392",
-    "composerIcon": "./assets/icon.svg",
+    "brandColor": "#017164",
+    "composerIcon": "./assets/icon.png",
     "logo": "./assets/icon.png"
   },
-  "license": "MIT"
+  "license": "Apache-2.0"
 }

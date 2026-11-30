@@ -13,6 +13,6 @@ Install in Claude Code (once the folder is published as its own public repositor
 /plugin install linus-ai --marketplace odayadli/linus-ai-plugin
 ```
 
-The MIT licence covers this folder only (manifests and skills), not the Linus service. Privacy: https://linusai.app/privacy
+Licence: Apache-2.0 for the manifests and skill text (`LICENSE`). The Linus AI name, logo and icon are not licensed, and the Linus service is governed by its Terms of Service (`NOTICE`). Privacy: https://linusai.app/privacy
 
 Check it with `claude plugin validate plugins/linus-ai` from the repository root.
