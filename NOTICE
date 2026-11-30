@@ -4,7 +4,7 @@ Copyright 2026 Linus AI
 The plugin's manifests, configuration and skill text are licensed under the Apache License, Version 2.0 (LICENSE).
 
 Not covered by that licence:
-- The Linus AI name, logo and app icon (including assets/icon.png) are trademarks and artwork of Linus AI. They are
+- The Linus AI name, logo and app icon (including the app icon) are trademarks and artwork of Linus AI. They are
   included only to identify this plugin in AI app directories; no right to use them is granted (Apache License 2.0,
   section 6). Forks must remove them and use another name.
 - The Linus AI service the plugin connects to (https://api.linusai.app) is governed by the Linus AI Terms of Service
