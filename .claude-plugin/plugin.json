@@ -1,0 +1,23 @@
+{
+  "name": "linus-ai",
+  "version": "1.0.0",
+  "description": "Your Linus AI library in Claude: search and read the links, recipes, places and PDFs you saved, save new ones, and turn a plan you make with Claude into a Linus plan, goal, tracker or trip you can tick off on your phone.",
+  "author": {
+    "name": "Linus AI",
+    "url": "https://linusai.app"
+  },
+  "homepage": "https://linusai.app/help/ai-apps",
+  "keywords": [
+    "bookmarks",
+    "read later",
+    "notes",
+    "plans",
+    "goals",
+    "habit tracker",
+    "trip planner",
+    "study plan"
+  ],
+  "mcpServers": "./.mcp.json",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://linusai.app/privacy"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "linus-ai",
+  "description": "The Linus AI plugin: your saved links, notes and plans in Claude.",
+  "owner": {
+    "name": "Linus AI",
+    "url": "https://linusai.app"
+  },
+  "plugins": [
+    {
+      "name": "linus-ai",
+      "source": "./",
+      "description": "Search, save and plan with your Linus AI library."
+    }
+  ]
+}

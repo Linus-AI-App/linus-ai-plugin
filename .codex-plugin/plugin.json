@@ -1,0 +1,38 @@
+{
+  "name": "linus-ai",
+  "version": "1.0.0",
+  "description": "Search and save to your Linus AI library, and turn plans into Linus plans, goals, trackers and trips.",
+  "keywords": [
+    "bookmarks",
+    "notes",
+    "plans",
+    "goals",
+    "trip planner",
+    "study plan"
+  ],
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Linus AI",
+    "shortDescription": "Your saved links, notes and plans",
+    "longDescription": "Linus AI keeps the links, recipes, places, videos and PDFs you save, with AI summaries. Connect it to search and read your library, save new pages, write notes, and save the plans you make here (a study plan, a training schedule, a habit tracker, a trip) into Linus's Plans and Goals tabs, ready to tick off on your phone. Sign in with your Linus account; you choose what the app may do, and it can never delete your links.",
+    "developerName": "Linus AI",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://linusai.app",
+    "privacyPolicyURL": "https://linusai.app/privacy",
+    "termsOfServiceURL": "https://linusai.app/terms",
+    "defaultPrompt": [
+      "Find what I saved about sourdough and summarise it",
+      "Make me an 8-week Spanish study plan and save it to Linus",
+      "Plan 3 days in Lisbon from my saved places and save it as a trip"
+    ],
+    "brandColor": "#14A392",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.png"
+  },
+  "license": "MIT"
+}
