@@ -10,7 +10,7 @@ The tools and their behaviour live in the backend (`backend/src/services/mcp/`);
 Install in Claude Code (once the folder is published as its own public repository, see the submission doc):
 
 ```
-/plugin install linus-ai --marketplace odayadli/linus-ai-plugin
+/plugin install linus-ai --marketplace Linus-AI-App/linus-ai-plugin
 ```
 
 Licence: Apache-2.0 for the manifests and skill text (`LICENSE`). The Linus AI name, logo and icon are not licensed, and the Linus service is governed by its Terms of Service (`NOTICE`). Privacy: https://linusai.app/privacy
