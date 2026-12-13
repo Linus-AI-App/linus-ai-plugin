@@ -1,6 +1,6 @@
 ---
 name: plan-with-linus
-description: Save a plan the user makes with you (a study plan, training schedule, habit or routine, meal plan, savings or weight tracker, project, event or trip) into their Linus AI app, where they tick it off on their phone. Use when the user asks to save, keep, track or "put in Linus" a plan, goal, routine, checklist or itinerary, or to check in on one.
+description: Save a plan the user makes with you (a study plan, training schedule, habit or routine, meal plan, savings or weight tracker, project, event or trip) into their Linus AI app, where they tick it off on their phone. Use when the user asks to save, keep, track or "put in Linus" a plan, goal, routine, checklist or itinerary, or to check in on, read, change or delete one.
 ---
 
 # Plan with Linus
@@ -11,6 +11,12 @@ Linus AI shows saved plans in its **Plans** tab (doing: a routine, a trip, an ev
 
 - Only when the user asks to save or track it (or agrees when you offer). Show the plan in chat first, then call `create_plan` once.
 - To follow up: `list_goals` (progress, next step), `checkin_goal` (a new number and/or a few words).
+
+## Reading and changing a saved plan
+
+- Plans and goals: `list_goals`, then `get_plan` (every step numbered from 0). `update_plan` changes the title, why, deadline, number target or state (`done` finishes it, `paused`, `active`), ticks or rewords single steps with `step_edits` by index, or takes the whole plan again as `sections` / `items` to add, remove or reorder steps (steps whose words stay keep their ticks and details).
+- Trips and dated plans: `list_trips`, `get_trip`, `update_trip` (title, dates: moving the start keeps the length; `step_edits`; or the whole itinerary as `days`).
+- Read the plan before you change it, and show the user the change. Use `delete_plan` / `delete_trip` only when the user asks to delete; to finish a plan, mark it done instead.
 
 ## How to shape it (`create_plan`)
 
